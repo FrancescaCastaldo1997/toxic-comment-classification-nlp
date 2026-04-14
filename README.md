@@ -54,3 +54,6 @@ This project helped me develop skills in:
 - recurrent neural networks
 - multi-label classification
 - model evaluation and threshold tuning
+
+## Dataset
+The dataset was provided as part of the training program and is not included in this repository.
